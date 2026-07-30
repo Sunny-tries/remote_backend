@@ -38,3 +38,5 @@ if [[ $TRAVIS_BRANCH == 'master' ]]
 then
   ./terraform apply -auto-approve || exit 1
 fi
+
+# Dummyline

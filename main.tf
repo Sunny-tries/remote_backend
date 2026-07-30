@@ -14,7 +14,7 @@ resource "null_resource" "test" {
   }
 }
 
-# Output random number
+# Outputting random number with TF provider
 output "random_number" {
   value = "${random_id.random.dec}"
 }
@@ -27,3 +27,4 @@ output "random_number" {
 #}
 
 # I'm making a change
+# What is a furbie
